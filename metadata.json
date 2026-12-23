@@ -1,0 +1,6 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "Mobile-first campus lost and found board for reporting, matching, and recovering items using a BT ID.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
